@@ -946,7 +946,7 @@
           flex-direction: column;
           align-items: stretch;
           justify-content: center;
-          gap: 10px;
+          gap: 4px;
         }
 
         body > header nav {
@@ -954,14 +954,15 @@
           min-height: 0;
           flex-wrap: wrap;
           justify-content: center;
-          gap: 12px 16px;
+          gap: 6px 16px;
         }
 
         body > header nav > .nav-links {
           flex: 1 1 100%;
           flex-wrap: wrap;
           justify-content: center;
-          gap: 10px 16px;
+          gap: 6px 14px;
+          margin-block-start: 0;
         }
 
         body > header nav > .logo {
@@ -1671,9 +1672,9 @@
     style.textContent = `
       body > header nav > .logo {
         display: inline-block;
-        width: 132px;
-        height: 42px;
-        flex: 0 0 132px;
+        width: 160px;
+        height: 52px;
+        flex: 0 0 160px;
         overflow: hidden;
         background: center / contain no-repeat url("${logoUrl}");
         color: transparent !important;
@@ -1683,9 +1684,9 @@
       }
       @media (max-width: 700px) {
         body > header nav > .logo {
-          width: 124px;
-          height: 40px;
-          flex-basis: 124px;
+          width: 148px;
+          height: 48px;
+          flex-basis: 148px;
         }
       }
     `;
