@@ -1665,7 +1665,7 @@
 
   // SODO original image logo — use the user's exact PNG without redrawing it.
   function installOriginalLogo() {
-    const logoUrl = "https://i.ibb.co/WWR70cDK/IMG-6415.png";
+    const logoUrl = "/sodo/assets/sodo-logo-original.png";
     const style = document.createElement("style");
     style.id = "sodo-original-logo-style";
     style.textContent = `
