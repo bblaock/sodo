@@ -1663,8 +1663,47 @@
     });
   }
 
+  // SODO original image logo — use the user's exact PNG without redrawing it.
+  function installOriginalLogo() {
+    const logoUrl = "https://i.ibb.co/WWR70cDK/IMG-6415.png";
+    const style = document.createElement("style");
+    style.id = "sodo-original-logo-style";
+    style.textContent = `
+      body > header nav > .logo {
+        display: inline-block;
+        width: 132px;
+        height: 79px;
+        flex: 0 0 132px;
+        overflow: hidden;
+        background: center / contain no-repeat url("${logoUrl}");
+        color: transparent !important;
+        font-size: 0 !important;
+        letter-spacing: 0 !important;
+        line-height: 0;
+      }
+      @media (max-width: 700px) {
+        body > header nav > .logo {
+          width: 124px;
+          height: 74px;
+          flex-basis: 124px;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+
+    let favicon = document.querySelector('link[rel~="icon"]');
+    if (!favicon) {
+      favicon = document.createElement("link");
+      favicon.rel = "icon";
+      document.head.appendChild(favicon);
+    }
+    favicon.type = "image/png";
+    favicon.href = logoUrl;
+  }
+
   function initialize() {
     installStyles();
+    installOriginalLogo();
     installCinemaLightTheme();
     installMotionSystem();
     createControls();
