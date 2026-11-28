@@ -1663,16 +1663,16 @@
     });
   }
 
-  // SODO original image logo — use the user's exact PNG without redrawing it.
+  // SODO original logo — cropped to its artwork with a transparent background.
   function installOriginalLogo() {
-    const logoUrl = "/sodo/assets/sodo-logo-original.png";
+    const logoUrl = "/sodo/assets/sodo-logo-transparent.svg";
     const style = document.createElement("style");
     style.id = "sodo-original-logo-style";
     style.textContent = `
       body > header nav > .logo {
         display: inline-block;
         width: 132px;
-        height: 79px;
+        height: 42px;
         flex: 0 0 132px;
         overflow: hidden;
         background: center / contain no-repeat url("${logoUrl}");
@@ -1684,7 +1684,7 @@
       @media (max-width: 700px) {
         body > header nav > .logo {
           width: 124px;
-          height: 74px;
+          height: 40px;
           flex-basis: 124px;
         }
       }
@@ -1697,7 +1697,7 @@
       favicon.rel = "icon";
       document.head.appendChild(favicon);
     }
-    favicon.type = "image/png";
+    favicon.type = "image/svg+xml";
     favicon.href = logoUrl;
   }
 
