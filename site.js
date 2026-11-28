@@ -1665,7 +1665,7 @@
 
   // SODO original logo — cropped to its artwork with a transparent background.
   function installOriginalLogo() {
-    const logoUrl = "/sodo/assets/sodo-logo-transparent.svg";
+    const logoUrl = "https://i.ibb.co/mVcq21TW/IMG-6416.png";
     const style = document.createElement("style");
     style.id = "sodo-original-logo-style";
     style.textContent = `
