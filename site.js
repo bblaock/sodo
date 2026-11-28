@@ -942,7 +942,7 @@
       @media (max-width: 700px) {
         body > header {
           min-height: 0;
-          padding: 18px 16px;
+          padding: 10px 16px;
           flex-direction: column;
           align-items: stretch;
           justify-content: center;
@@ -952,6 +952,8 @@
         body > header nav {
           width: 100%;
           min-height: 0;
+          padding: 0;
+          align-items: center;
           flex-wrap: wrap;
           justify-content: center;
           gap: 6px 16px;
@@ -1676,7 +1678,7 @@
         height: 52px;
         flex: 0 0 160px;
         overflow: hidden;
-        background: center / contain no-repeat url("${logoUrl}");
+        background: center / 140% auto no-repeat url("${logoUrl}");
         color: transparent !important;
         font-size: 0 !important;
         letter-spacing: 0 !important;
