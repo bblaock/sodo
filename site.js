@@ -1669,6 +1669,7 @@
   // SODO original logo — cropped to its artwork with a transparent background.
   function installOriginalLogo() {
     const logoUrl = "https://i.ibb.co/mVcq21TW/IMG-6416.png";
+    const lightLogoUrl = "https://i.ibb.co/qYstgJyv/IMG-6420.png";
     const style = document.createElement("style");
     style.id = "sodo-original-logo-style";
     style.textContent = `
@@ -1701,9 +1702,9 @@
         position: absolute;
         inset: 0;
         pointer-events: none;
-        background: center / contain no-repeat url("${logoUrl}");
-        filter: brightness(.12) contrast(1.1);
-        clip-path: inset(0 0 0 29%);
+        background: center / contain no-repeat url("${lightLogoUrl}");
+        filter: none;
+        clip-path: none;
       }
     `;
     document.head.appendChild(style);
