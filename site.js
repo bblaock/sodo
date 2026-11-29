@@ -1671,9 +1671,9 @@
     style.textContent = `
       body > header nav > .logo {
         display: inline-block;
-        width: 112px;
-        height: 67px;
-        flex: 0 0 112px;
+        width: 132px;
+        height: 79px;
+        flex: 0 0 132px;
         overflow: hidden;
         background: center / contain no-repeat url("${logoUrl}");
         color: transparent !important;
@@ -1683,9 +1683,9 @@
       }
       @media (max-width: 700px) {
         body > header nav > .logo {
-          width: 106px;
-          height: 64px;
-          flex-basis: 106px;
+          width: 124px;
+          height: 74px;
+          flex-basis: 124px;
         }
       }
     `;
