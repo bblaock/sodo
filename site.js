@@ -1674,11 +1674,12 @@
     style.textContent = `
       body > header nav > .logo {
         display: inline-block;
-        width: 160px;
-        height: 52px;
-        flex: 0 0 160px;
-        overflow: hidden;
-        background: center / 140% auto no-repeat url("${logoUrl}");
+        box-sizing: border-box;
+        width: 132px;
+        height: 86px;
+        flex: 0 0 132px;
+        overflow: visible;
+        background: center / contain no-repeat url("${logoUrl}");
         color: transparent !important;
         font-size: 0 !important;
         letter-spacing: 0 !important;
@@ -1686,9 +1687,9 @@
       }
       @media (max-width: 700px) {
         body > header nav > .logo {
-          width: 148px;
-          height: 48px;
-          flex-basis: 148px;
+          width: 124px;
+          height: 81px;
+          flex-basis: 124px;
         }
       }
     `;
