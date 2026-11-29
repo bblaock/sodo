@@ -946,7 +946,7 @@
           flex-direction: column;
           align-items: stretch;
           justify-content: center;
-          gap: 4px;
+          gap: 2px;
         }
 
         body > header nav {
@@ -956,7 +956,7 @@
           align-items: center;
           flex-wrap: wrap;
           justify-content: center;
-          gap: 6px 16px;
+          gap: 2px 14px;
         }
 
         body > header nav > .nav-links {
@@ -1145,7 +1145,7 @@
 
       @media(max-width:700px) {
         .site-tools {
-          margin: 8px 0;
+          margin: 2px 0;
           gap: 7px;
         }
 
@@ -1688,9 +1688,22 @@
       @media (max-width: 700px) {
         body > header nav > .logo {
           width: 124px;
-          height: 81px;
+          height: 60px;
           flex-basis: 124px;
         }
+      }
+
+      body.light-mode > header nav > .logo {
+        position: relative;
+      }
+      body.light-mode > header nav > .logo::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: center / contain no-repeat url("${logoUrl}");
+        filter: brightness(.12) contrast(1.1);
+        clip-path: inset(0 0 0 29%);
       }
     `;
     document.head.appendChild(style);
