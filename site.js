@@ -1666,62 +1666,9 @@
     });
   }
 
-  // SODO original logo — cropped to its artwork with a transparent background.
-  function installOriginalLogo() {
-    const logoUrl = "https://i.ibb.co/mVcq21TW/IMG-6416.png";
-    const lightLogoUrl = "https://i.ibb.co/qYstgJyv/IMG-6420.png";
-    const style = document.createElement("style");
-    style.id = "sodo-original-logo-style";
-    style.textContent = `
-      body > header nav > .logo {
-        display: inline-block;
-        box-sizing: border-box;
-        width: 132px;
-        height: 86px;
-        flex: 0 0 132px;
-        overflow: visible;
-        background: center / contain no-repeat url("${logoUrl}");
-        color: transparent !important;
-        font-size: 0 !important;
-        letter-spacing: 0 !important;
-        line-height: 0;
-      }
-      @media (max-width: 700px) {
-        body > header nav > .logo {
-          width: 124px;
-          height: 60px;
-          flex-basis: 124px;
-        }
-      }
-
-      body.light-mode > header nav > .logo {
-        position: relative;
-      }
-      body.light-mode > header nav > .logo::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        pointer-events: none;
-        background: center / contain no-repeat url("${lightLogoUrl}");
-        filter: none;
-        clip-path: none;
-      }
-    `;
-    document.head.appendChild(style);
-
-    let favicon = document.querySelector('link[rel~="icon"]');
-    if (!favicon) {
-      favicon = document.createElement("link");
-      favicon.rel = "icon";
-      document.head.appendChild(favicon);
-    }
-    favicon.type = "image/svg+xml";
-    favicon.href = logoUrl;
-  }
 
   function initialize() {
     installStyles();
-    installOriginalLogo();
     installCinemaLightTheme();
     installMotionSystem();
     createControls();
